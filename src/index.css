@@ -1,13 +1,163 @@
 body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #e1bee7);
+  min-height: 100vh;
+  animation: gradientBG 8s ease infinite;
+  background-size: 400% 400%;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+nav h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  text-align: center;
+  margin: 20px 0;
+  background: linear-gradient(90deg, #ff6a00, #ee0979, #2196f3);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.searchBar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 20px auto;
+  gap: 10px;
+  width: 100%;
+}
+
+.searchBar input {
+  width: 80%;
+  max-width: 400px;
+  padding: 12px 15px;
+  border: 2px solid transparent;
+  border-radius: 30px;
+  font-size: 16px;
+  outline: none;
+  background: white;
+  color: #333;
+  transition: all 0.3s ease;
+  text-align: center;
+  margin-left: 451px;
+}
+
+.searchBar input:focus {
+  border-color: #ff6a00;
+  box-shadow: 0 0 10px rgba(255, 106, 0, 0.7);
+}
+
+.searchBar button {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-right: 494px;
+}
+
+.searchBar button:hover {
+  background: linear-gradient(135deg, #ee0979, #2196f3);
+  transform: scale(1.05);
+}
+
+.showData {
+  display: grid;
+  justify-content: center;
+  width: 80%;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  margin: auto;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+  text-align: left;
+  max-width: 350px;
+  margin: auto;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.image-wrapper {
+  overflow: hidden;
+  border-radius: 15px 15px 0 0;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.card img:hover {
+  transform: scale(1.1) rotate(2deg);
+  filter: brightness(1.1);
+}
+
+.card h2 {
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 15px;
+  font-size: 1.4rem;
+}
+
+
+.card a {
+  display: block;
+  padding: 12px;
+  text-align: left;
+  text-decoration: none;
+  font-weight: 600;
+  color: #ff6a00;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
+
+.card a:hover {
+  color: #ee0979;
+  padding-left: 18px;
+}
+
+button {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  border: none;
+  color: white;
+  padding: 12px 20px;
+  margin: 20px auto;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: block;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255, 106, 0, 0.8);
 }
