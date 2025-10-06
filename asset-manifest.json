@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/image-search-app/static/css/main.407894a0.css",
+    "main.js": "/image-search-app/static/js/main.28f8d590.js",
+    "index.html": "/image-search-app/index.html",
+    "main.407894a0.css.map": "/image-search-app/static/css/main.407894a0.css.map",
+    "main.28f8d590.js.map": "/image-search-app/static/js/main.28f8d590.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.407894a0.css",
+    "static/js/main.28f8d590.js"
+  ]
+}
